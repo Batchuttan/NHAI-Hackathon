@@ -1,0 +1,384 @@
+{
+  "report_title": "NHAI DPR REVIEW REPORT",
+  "generated_at": "2026-12-03T13:02:56.962345+00:00",
+  "report_status": "complete",
+  "project": {
+    "id": "40429e7d-3eb8-4f22-b0cd-8404f0cd3b2c",
+    "name": "Synthetic Demo: NH-44 Bypass DPR Review",
+    "highway_number": "NH-44",
+    "state": "Madhya Pradesh",
+    "project_section": "Km 38+000 to Km 72+500 (Synthetic Demo)",
+    "length_km": 34.5,
+    "review_date": "2026-12-03",
+    "reviewer_team": "NHAI Demo Appraisal Cell",
+    "is_synthetic_demo": true
+  },
+  "documents_reviewed": [
+    {
+      "filename": "Synthetic_DPR_Report.pdf",
+      "doc_type": "DPR Report",
+      "page_count": 1,
+      "tables_detected": 0,
+      "images_detected": 0,
+      "extracted_text_status": "completed",
+      "status": "completed"
+    },
+    {
+      "filename": "Synthetic_Technical_Schedule.pdf",
+      "doc_type": "Technical Schedule",
+      "page_count": 1,
+      "tables_detected": 1,
+      "images_detected": 0,
+      "extracted_text_status": "completed",
+      "status": "completed"
+    },
+    {
+      "filename": "Synthetic_GAD_Bridge_B12.pdf",
+      "doc_type": "GAD",
+      "page_count": 1,
+      "tables_detected": 0,
+      "images_detected": 0,
+      "extracted_text_status": "completed",
+      "status": "completed"
+    },
+    {
+      "filename": "Synthetic_BOQ_Schedule.xlsx",
+      "doc_type": "BOQ",
+      "page_count": 1,
+      "tables_detected": 1,
+      "images_detected": 0,
+      "extracted_text_status": "completed",
+      "status": "completed"
+    },
+    {
+      "filename": "Synthetic_Cost_Estimate.xlsx",
+      "doc_type": "Cost Estimate",
+      "page_count": 1,
+      "tables_detected": 1,
+      "images_detected": 0,
+      "extracted_text_status": "completed",
+      "status": "completed"
+    }
+  ],
+  "validation_summary": {
+    "total_checks": 55,
+    "passed": 45,
+    "warnings": 1,
+    "failed": 9,
+    "not_applicable": 0,
+    "module": "Full Validation"
+  },
+  "findings_summary": {
+    "total": 10,
+    "critical": 2,
+    "major": 8,
+    "minor": 0,
+    "advisory": 0,
+    "by_category": {
+      "Chainage mismatch": 1,
+      "Drawing/report inconsistency": 3,
+      "Structure inconsistency": 1,
+      "Quantity mismatch": 1,
+      "Cost/BOQ inconsistency": 1,
+      "Missing information": 1,
+      "Technical parameter issue": 2
+    }
+  },
+  "detailed_findings": [
+    {
+      "finding_code": "F-001",
+      "category": "Chainage mismatch",
+      "severity": "MAJOR",
+      "title": "Chainage mismatch for structure B-12 (45+200 vs 45+350)",
+      "description": "A chainage discrepancy of 150.0 m was detected for structure B-12 between Synthetic_DPR_Report.pdf (p.1: 45+200) and Synthetic_Technical_Schedule.pdf (p.1: 45+350).",
+      "source": "Synthetic_DPR_Report.pdf (Page 1): 45+200",
+      "comparison": "Synthetic_Technical_Schedule.pdf (Page 1): 45+350",
+      "difference": "150.0 m",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify the approved alignment chainage for B-12 and reconcile Synthetic_DPR_Report.pdf (Page 1) with Synthetic_Technical_Schedule.pdf (Page 1).",
+      "confidence": 94.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_DPR_Report.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Bridge B-12 (Major Bridge across River Narmada Tributary) is proposed at Chainage 45+200 with a Bridge Length of 120 m and Deck Width of 12.5 m (Drawing Ref: GAD-BR-12)."
+        },
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT",
+          "snippet": "Drawing Ref B-12 Major Bridge 45+350 120 m"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-002",
+      "category": "Drawing/report inconsistency",
+      "severity": "MAJOR",
+      "title": "Chainage mismatch for structure B-12 (45+350 vs 45+200)",
+      "description": "A chainage discrepancy of 150.0 m was detected for structure B-12 between Synthetic_Technical_Schedule.pdf (p.1: 45+350) and Synthetic_GAD_Bridge_B12.pdf (p.1: 45+200).",
+      "source": "Synthetic_Technical_Schedule.pdf (Page 1): 45+350",
+      "comparison": "Synthetic_GAD_Bridge_B12.pdf (Page 1): 45+200",
+      "difference": "150.0 m",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify the approved alignment chainage for B-12 and reconcile Synthetic_Technical_Schedule.pdf (Page 1) with Synthetic_GAD_Bridge_B12.pdf (Page 1).",
+      "confidence": 94.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT",
+          "snippet": "Drawing Ref B-12 Major Bridge 45+350 120 m"
+        },
+        {
+          "document": "Synthetic_GAD_Bridge_B12.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Drawing No: GAD-BR-12 | Structure ID: B-12 | Chainage: 45+200"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-003",
+      "category": "Drawing/report inconsistency",
+      "severity": "MAJOR",
+      "title": "Length mismatch for B-12 (120 m vs 125 m)",
+      "description": "A length inconsistency of 5.00 m was detected for B-12 between Synthetic_DPR_Report.pdf (p.1: 120 m) and Synthetic_GAD_Bridge_B12.pdf (p.1: 125 m).",
+      "source": "Synthetic_DPR_Report.pdf (Page 1): 120 m",
+      "comparison": "Synthetic_GAD_Bridge_B12.pdf (Page 1): 125 m",
+      "difference": "5.00 m",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Cross-check structural design calculations and GAD/Drawings for B-12 (length) and update the conflicting document before appraisal.",
+      "confidence": 91.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_DPR_Report.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Bridge B-12 (Major Bridge across River Narmada Tributary) is proposed at Chainage 45+200 with a Bridge Length of 120 m and Deck Width of 12.5 m (Drawing Ref: GAD-BR-12)."
+        },
+        {
+          "document": "Synthetic_GAD_Bridge_B12.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Bridge Length: 125 m (5 Spans x 25.0 m) | Deck Width: 12.5 m | Vertical Clearance: 5.5 m OVERALL BRIDGE LENGTH = 125.0 m (5 x 25m) GAD-BR-12 | BRIDGE B-12 | CH. 45+200 (SYNTHETIC)"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-004",
+      "category": "Drawing/report inconsistency",
+      "severity": "MAJOR",
+      "title": "Length mismatch for B-12 (120 m vs 125 m)",
+      "description": "A length inconsistency of 5.00 m was detected for B-12 between Synthetic_Technical_Schedule.pdf (p.1: 120 m) and Synthetic_GAD_Bridge_B12.pdf (p.1: 125 m).",
+      "source": "Synthetic_Technical_Schedule.pdf (Page 1): 120 m",
+      "comparison": "Synthetic_GAD_Bridge_B12.pdf (Page 1): 125 m",
+      "difference": "5.00 m",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Cross-check structural design calculations and GAD/Drawings for B-12 (length) and update the conflicting document before appraisal.",
+      "confidence": 91.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Table 1.1 | Drawing GAD-BR-12",
+          "snippet": "Row 2 (Table 1.1): B-12 | Major Bridge | 45+350 | 120 m | 12.5 m | 5.5 m | GAD-BR-12"
+        },
+        {
+          "document": "Synthetic_GAD_Bridge_B12.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Bridge Length: 125 m (5 Spans x 25.0 m) | Deck Width: 12.5 m | Vertical Clearance: 5.5 m OVERALL BRIDGE LENGTH = 125.0 m (5 x 25m) GAD-BR-12 | BRIDGE B-12 | CH. 45+200 (SYNTHETIC)"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-005",
+      "category": "Structure inconsistency",
+      "severity": "MAJOR",
+      "title": "Structure S-21 listed in Technical Schedule but not found in DPR Report",
+      "description": "Structure S-21 appears in Synthetic_Technical_Schedule.pdf (p.1) but was not detected in Synthetic_DPR_Report.pdf.",
+      "source": "Synthetic_Technical_Schedule.pdf (Page 1): S-21 (Present)",
+      "comparison": "Synthetic_DPR_Report.pdf (Page N/A): Not found in DPR text/tables",
+      "difference": "Missing cross-reference",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify whether structure S-21 is part of the approved scope and update Synthetic_DPR_Report.pdf or remove from the schedule.",
+      "confidence": 88.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-VUP-01",
+          "snippet": "5.5 m GAD-VUP-01 S-21 Box Culvert 66+750 12 m"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-006",
+      "category": "Quantity mismatch",
+      "severity": "MAJOR",
+      "title": "Quantity mismatch for item 4.02 (1250 m3 vs 1350 m3)",
+      "description": "Quantity discrepancy of 100.00 m3 (7.41%) detected for 'RCC M35 Superstructure Concrete (Bridge B-12)' between Synthetic_BOQ_Schedule.xlsx (p.1: 1250 m3) and Synthetic_Cost_Estimate.xlsx (p.1: 1350 m3).",
+      "source": "Synthetic_BOQ_Schedule.xlsx (Page 1): 1250 m3",
+      "comparison": "Synthetic_Cost_Estimate.xlsx (Page 1): 1350 m3",
+      "difference": "100.00 m3 (7.41%)",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify quantity take-off sheets for item 4.02 and reconcile Synthetic_BOQ_Schedule.xlsx with Synthetic_Cost_Estimate.xlsx.",
+      "confidence": 94.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_BOQ_Schedule.xlsx",
+          "page": 1,
+          "location": "Page 1 | BOQ_Civil_Works | Sheet: BOQ_Civil_Works",
+          "snippet": "Row 4 (Sheet: BOQ_Civil_Works): 4.02 | RCC M35 Superstructure Concrete (Bridge B-12) | m3 | 1250 | 8200 | 10250000"
+        },
+        {
+          "document": "Synthetic_Cost_Estimate.xlsx",
+          "page": 1,
+          "location": "Page 1 | Abstract_Cost_Estimate | Sheet: Abstract_Cost_Estimate",
+          "snippet": "Row 4 (Sheet: Abstract_Cost_Estimate): 4.02 | RCC M35 Superstructure Concrete (Bridge B-12) | m3 | 1350 | 8200 | 11070000"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-007",
+      "category": "Cost/BOQ inconsistency",
+      "severity": "MAJOR",
+      "title": "Cost amount mismatch for item 4.02 (INR 10250000 vs INR 11070000)",
+      "description": "Estimated amount mismatch of INR 820,000.00 (7.41%) detected for item 4.02 between Synthetic_BOQ_Schedule.xlsx (p.1) and Synthetic_Cost_Estimate.xlsx (p.1).",
+      "source": "Synthetic_BOQ_Schedule.xlsx (Page 1): INR 10250000",
+      "comparison": "Synthetic_Cost_Estimate.xlsx (Page 1): INR 11070000",
+      "difference": "INR 820,000.00 (7.41%)",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Reconcile unit rates and quantities for item 4.02 across BOQ and Cost Estimate.",
+      "confidence": 91.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_BOQ_Schedule.xlsx",
+          "page": 1,
+          "location": "Page 1 | BOQ_Civil_Works | Sheet: BOQ_Civil_Works",
+          "snippet": "Row 4 (Sheet: BOQ_Civil_Works): 4.02 | RCC M35 Superstructure Concrete (Bridge B-12) | m3 | 1250 | 8200 | 10250000"
+        },
+        {
+          "document": "Synthetic_Cost_Estimate.xlsx",
+          "page": 1,
+          "location": "Page 1 | Abstract_Cost_Estimate | Sheet: Abstract_Cost_Estimate",
+          "snippet": "Row 4 (Sheet: Abstract_Cost_Estimate): 4.02 | RCC M35 Superstructure Concrete (Bridge B-12) | m3 | 1350 | 8200 | 11070000"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-008",
+      "category": "Missing information",
+      "severity": "MAJOR",
+      "title": "Missing length for structure ROB-02",
+      "description": "Required attribute 'length' for structure ROB-02 is blank or marked '-' in Synthetic_Technical_Schedule.pdf (p.1, Table 1.1).",
+      "source": "Synthetic_Technical_Schedule.pdf (Page 1): -",
+      "comparison": "Expected length",
+      "difference": "Missing required field",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Obtain the verified length for ROB-02 from structural drawings/GAD and populate the schedule.",
+      "confidence": 93.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Table 1.1 | Drawing GAD-ROB-02",
+          "snippet": "Row 4 (Table 1.1): ROB-02 | Road Over Bridge | 54+800 | - | 12.5 m | 6.5 m | GAD-ROB-02"
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-009",
+      "category": "Technical parameter issue",
+      "severity": "CRITICAL",
+      "title": "Inconsistent Design Speed across documents (100 kmph vs 80 kmph)",
+      "description": "Technical design parameter 'Design Speed' differs between Synthetic_DPR_Report.pdf (p.1: 100 kmph) and Synthetic_Technical_Schedule.pdf (p.1: 80 kmph).",
+      "source": "Synthetic_DPR_Report.pdf (Page 1): 100 kmph",
+      "comparison": "Synthetic_Technical_Schedule.pdf (Page 1): 80 kmph",
+      "difference": "20.00 kmph",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify the governing Design Speed against approved design basis / applicable technical standards and harmonize all DPR chapters and schedules.",
+      "confidence": 90.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_DPR_Report.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT",
+          "snippet": "Design Speed: 100 kmph (ruling gradient 2.0%, camber 2.5%)."
+        },
+        {
+          "document": "Synthetic_Technical_Schedule.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT",
+          "snippet": "Design Speed: 80 kmph | Carriageway Width: 21.0 m | Design Subgrade CBR: 10 %."
+        }
+      ],
+      "reviewer_comments": []
+    },
+    {
+      "finding_code": "F-010",
+      "category": "Technical parameter issue",
+      "severity": "CRITICAL",
+      "title": "Inconsistent Vertical Clearance across documents (6.5 m vs 5.5 m)",
+      "description": "Technical design parameter 'Vertical Clearance' differs between Synthetic_DPR_Report.pdf (p.1: 6.5 m) and Synthetic_GAD_Bridge_B12.pdf (p.1: 5.5 m).",
+      "source": "Synthetic_DPR_Report.pdf (Page 1): 6.5 m",
+      "comparison": "Synthetic_GAD_Bridge_B12.pdf (Page 1): 5.5 m",
+      "difference": "1.00 m",
+      "applicable_requirement": "Reference requirement unavailable \u2014 expert verification required.",
+      "suggested_action": "Verify the governing Vertical Clearance against approved design basis / applicable technical standards and harmonize all DPR chapters and schedules.",
+      "confidence": 90.0,
+      "review_status": "New",
+      "ai_notice": "AI-generated finding \u2014 requires expert review.",
+      "evidences": [
+        {
+          "document": "Synthetic_DPR_Report.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT",
+          "snippet": "Structure ROB-02 (Road Over Bridge) is proposed at Chainage 54+800 with Total Length 75 m and Vertical Clearance 6.5 m."
+        },
+        {
+          "document": "Synthetic_GAD_Bridge_B12.pdf",
+          "page": 1,
+          "location": "Page 1 | SYNTHETIC DEMO DATA \u2014 NOT AN OFFICIAL NHAI DOCUMENT | Drawing GAD-BR-12",
+          "snippet": "Bridge Length: 125 m (5 Spans x 25.0 m) | Deck Width: 12.5 m | Vertical Clearance: 5.5 m OVERALL BRIDGE LENGTH = 125.0 m (5 x 25m) GAD-BR-12 | BRIDGE B-12 | CH. 45+200 (SYNTHETIC)"
+        }
+      ],
+      "reviewer_comments": []
+    }
+  ],
+  "limitations": [
+    "Automated checks depend on text, table, and OCR extraction quality from submitted DPR files.",
+    "Engineering compliance rules are verified only against explicitly configured rules or uploaded authorized reference documents.",
+    "Scanned drawings/CAD diagrams without embedded vector text rely on experimental OCR when Tesseract is installed."
+  ],
+  "evaluation_status": "Evaluation dataset not yet configured.",
+  "disclaimer": "DISCLAIMER: Machine-generated findings are intended to assist expert review and do not replace the judgement of NHAI Principal/Domain Experts or Appraisal Committees. All AI-generated findings require expert verification prior to official approval decisions."
+}

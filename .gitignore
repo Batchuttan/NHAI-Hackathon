@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+npm-debug.log*
+repomix-output*.xml
+
+# Environment & Secrets
+.env
+*.local.env
+
+# Local Database & Uploads (do not commit NHAI sample DPRs or local DBs)
+backend/storage/
+backend/*.db
+backend/*.sqlite*
+data/nhai_sample/
+data/synthetic_demo/
+data/uploads/
+*.pdf
+!docs/**/*.pdf
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
